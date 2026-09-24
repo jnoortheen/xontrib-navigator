@@ -1,12 +1,11 @@
 [project.optional-dependencies]
-dev = ["pytest", "python-semantic-release>=7.33.2"]
+dev = ["pytest"]
 
-[tool.pdm.build]
-includes = ["xontrib"]
+[tool.pdm.version]
+source = "scm"
 [build-system]
-requires = ["pdm-pep517>=1.0.0"]
-build-backend = "pdm.pep517.api"
-
+requires = ["pdm-backend"]
+build-backend = "pdm.backend"
 
 [project]
 # PEP 621 project metadata
@@ -40,11 +39,6 @@ classifiers = [
 [project.urls]
 repository = "https://github.com/jnoortheen/xontrib-navigator"
 
-
-[tool.semantic_release]
-version_toml = ["pyproject.toml:project.version"]
-version_source = "tag"
-build_command = "python -m build"
 
 [project.entry-points."xonsh.xontribs"]
 commands = "xontrib_navigator.main"

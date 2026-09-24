@@ -7,7 +7,7 @@ Better directory navigation with keyboard shortcuts for [xonsh](https://github.c
 - install using pip. The xontrib will get auto-loaded using entry-points.
 
 ```sh
-xpip install xontrib-navigator # or add it to the shell project with uv add
+xpip install git+https://github.com/jnoortheen/xontrib-navigator.git # or add it to the shell project with uv add
 ```
 
 # Overview
