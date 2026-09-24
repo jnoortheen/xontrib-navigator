@@ -15,7 +15,7 @@ authors = [{ name = "Noortheen Raja", email = "jnoortheen@gmail.com" }]
 license = { text = "MIT" }
 requires-python = ">=3.9"
 dependencies = ["xonsh>=0.11", "prompt-toolkit"]
-name = "xontrib-hist-navigator"
+name = "xontrib-navigator"
 version = "1.0.2"
 description = "A Xonsh plugin to navigate between directories like fish's prevd/nextd"
 readme = "README.md"
@@ -38,11 +38,13 @@ classifiers = [
 ]
 
 [project.urls]
-homepage = "https://pypi.org/project/xontrib-hist-navigator"
-repository = "https://github.com/jnoortheen/xontrib-hist-navigator"
+repository = "https://github.com/jnoortheen/xontrib-navigator"
 
 
 [tool.semantic_release]
 version_toml = ["pyproject.toml:project.version"]
 version_source = "tag"
 build_command = "python -m build"
+
+[project.entry-points."xonsh.xontribs"]
+commands = "xontrib_navigator.main"

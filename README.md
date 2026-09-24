@@ -1,24 +1,13 @@
-# xontrib-hist-navigator
+# xontrib-navigator
 
-Fish-shell like `prevd` and `nextd` for [xonsh](https://github.com/xonsh/xonsh/) with keyboard shortcuts
+Better directory navigation with keyboard shortcuts for [xonsh](https://github.com/xonsh/xonsh/)
 
 # Usage
 
-- install using pip
-```sh
-pip install xontrib-hist-navigator
-```
-
-- or xpip (that is installed alongside xonsh)
+- install using pip. The xontrib will get auto-loaded using entry-points.
 
 ```sh
-xpip install xontrib-hist-navigator
-```
-
-- add to list of xontribs loaded.
-
-```sh
-xontrib load hist_navigator
+xpip install xontrib-navigator # or add it to the shell project with uv add
 ```
 
 # Overview
@@ -32,7 +21,7 @@ xontrib load hist_navigator
 | nextd   | move to next working directory in the history (if `prevd` is used) | Alt + Right Arrow |
 | listd   | list cd history                                                    |                   |
 | cd ..   | move to parent directory                                           | Alt + Up Arrow    |
-
+| lscd    | open a terminal file manager (broot/lf) for picking a directory    | Ctrl + N          |
 
 # Traversal behavior
 
@@ -128,6 +117,12 @@ As you can see `~/BASE/sub` was dropped from history because it wasn't
 the last visited directory at the time of changing the directory to
 `/tmp`.
 
+# Using a terminal file manager for ls+cd like behaviour
+
+running `lscd` (or pressing Ctrl+N) will open a terminal file manager.
+
+- [lf](https://github.com/gokcehan/lf)
+- [broot](https://github.com/canop/broot)
 
 # Release
 
