@@ -129,3 +129,7 @@ running `lscd` (or pressing Ctrl+N) will open a terminal file manager.
 ```sh
 semantic-release version && semantic-release publish
 ```
+
+# todos
+
+- update lscd behaviour to be like `https://github.com/kernel1983/lscd/` implementation
