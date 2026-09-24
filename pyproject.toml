@@ -1,5 +1,5 @@
 [project.optional-dependencies]
-dev = ["pytest", "black", "build>=0.10.0", "python-semantic-release>=7.33.2"]
+dev = ["pytest", "python-semantic-release>=7.33.2"]
 
 [tool.pdm.build]
 includes = ["xontrib"]
