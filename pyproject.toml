@@ -41,4 +41,4 @@ repository = "https://github.com/jnoortheen/xontrib-navigator"
 
 
 [project.entry-points."xonsh.xontribs"]
-commands = "xontrib_navigator.main"
+navigator = "xontrib_navigator.main"
